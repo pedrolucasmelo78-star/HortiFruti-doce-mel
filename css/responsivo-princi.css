@@ -1,0 +1,236 @@
+@media screen and (max-width: 600px) {
+ body {
+  overflow-x: hidden;
+ }
+ 
+  .container-links {
+    display: none;
+  }
+
+  .nav-bar {
+    position: relative;
+  }
+
+  .logo p {
+    text-align: center;
+    font-size: 30px;
+    font-weight: 700;
+
+  }
+
+  .header {
+    padding: 30px 20px;
+
+  }
+
+  .header h1 {
+    font-size: 19px;
+    font-weight: 700;
+    padding: 0 10px;
+    text-align: center;
+    line-height: 1.68;
+
+
+  }
+
+  main h2 {
+    margin: 0;
+    font-size: 35px;
+  }
+
+  .produtos {
+    margin-top: 40px;
+  }
+
+  figure {
+    flex-direction: column;
+  }
+
+  article p {
+    hyphens: auto;
+    text-align: justify;
+    font-size: 17px;
+
+  }
+
+  .sobre {
+     margin-top: 30%;
+    font-size: 38px;
+  }
+
+
+  .container-text p {
+
+    text-align:  left;
+    line-height: 1.7;
+    padding: 0 30px;
+    font-size: 17px;
+    hyphens: auto;
+  }
+
+  .local {
+    margin-top: 15%;
+    font-weight: 900;
+  }
+
+ 
+
+  .container-info p{
+    text-align: left;
+    line-height: 1.7;
+    hyphens: auto;
+    padding: 0 30px;
+    margin-top: 0;
+  }
+
+  .loc {
+    margin-top: 15%;
+  }
+
+
+
+  .destaque {
+    font-size: 25px;
+    padding: 0 40px;
+    margin-top: 13%;
+ 
+
+  }
+
+  address p {
+    text-align: center;
+    line-height: 1.5;
+  }
+
+
+
+  .footer-logo h3 {
+    font-size: 30px;
+    font-size: 24px;
+    text-align: center;
+  }
+
+
+
+  .icons {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    width: 100%;
+
+    gap: 10px;
+
+
+  }
+
+  .icons img {
+    width: 40px;
+    padding: 5px;
+
+  }
+
+  .creditos p {
+    font-size: 15px;
+    padding: 0 10px;
+    line-height: 1.6;
+    font-weight: 700;
+  }
+}
+
+/* media para tablets*/
+
+@media (min-width:768px) and (max-width:991px) {
+
+  .nav-bar {
+    position: relative;
+  }
+
+    .container-links {
+    display: none;
+  }
+
+
+
+
+  .logo p {
+    text-align: center;
+    font-size: 35px;
+    font-weight: 700;
+  }
+
+  .header {
+    padding-top: 80px;
+  }
+
+  main h2 {
+    font-size: 46px;
+    font-weight: 900;
+  }
+
+  .sobre{
+    font-size: 46px;
+    font-weight: 900;
+    margin-top: 10%;
+  }
+
+
+
+  .container-text p {
+    font-weight: 900;
+    font-size: 20px;
+    margin-top: 6%;
+    hyphens: auto;
+
+  }
+
+  .local {
+    font-size: 40px;
+    font-weight: 900;
+    margin-top: 7%;
+  }
+
+  .container-info p{
+    font-weight: 900;
+    font-size: 20px;
+    margin-top: 2%;
+    hyphens: auto;
+
+  }
+
+  .loc {
+    font-size: 25px;
+    margin-top: 7%;
+  }
+
+  .destaque {
+    font-size: 40px;
+  }
+
+  .footer-logo {
+    text-align: center;
+
+  }
+
+  .icons {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    width: 100%;
+    gap: 10px;
+  }
+
+
+  .icons img {
+    width: 40px;
+    padding: 5px;
+
+  }
+
+  .creditos p {
+    font-size: 22px;
+    padding: 0 20px;
+    line-height: 1.6;
+  }
+
+}
+

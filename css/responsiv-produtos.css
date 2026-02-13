@@ -1,0 +1,109 @@
+@media screen and (max-width: 600px) {
+    body {
+        overflow-x: hidden;
+    }
+
+
+
+    header a {
+        font-size: 20px;
+        font-weight: 900;
+    }
+
+    .legumes {
+        width: 35dvw;
+    }
+
+    .frutas {
+        width: 35dvw;
+        margin-top: 20px;
+    }
+
+
+
+    figcaption {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        justify-items: center;
+        align-items: center;
+        padding-top: 30px;
+        width: 100%;
+
+    }
+
+    .container-produtos {
+        max-width: 100%;
+        margin: 0 auto;
+    }
+
+    .container-produtos img {
+        margin-top: 22%;
+    }
+
+    .contact {
+        width: 70dvw;
+        max-width: 100%;
+        margin-top: 25%;
+        margin-right: auto;
+        margin-left: auto;
+        text-align: center;
+    }
+
+}
+
+/* media para tablets*/
+
+@media (min-width:768px) and (max-width:991px) {
+
+    .legumes {
+        width: 28dvw;
+    }
+
+    .frutas {
+        width: 20dvw;
+    }
+
+    .legumes h2 {
+        font-size: 36px;
+    }
+
+    .frutas h2 {
+        font-size: 36px;
+    }
+
+    figcaption {
+        display: grid;
+        grid-template-columns: repeat(2, 3fr);
+        justify-items: center;
+        align-items: center;
+        padding-top: 30px;
+        width: 100%;
+
+    }
+
+    .container-produtos {
+        max-width: 100%;
+        margin: 0 auto;
+    }
+
+    .container-produtos img {
+        margin-top: 40%;
+    }
+
+    .contact {
+
+         
+        width: 70dvw;
+        max-width: 100%;
+        margin-top: 20%;
+        margin-bottom: 10%;
+        margin-right: auto;
+        margin-left: auto;
+        text-align: center;
+    }
+
+
+    }
+
+
+

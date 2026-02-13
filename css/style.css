@@ -1,0 +1,283 @@
+@import url("https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+ 
+}
+
+body {
+  height: 100vh;
+  background: #a6af52;
+  font-family:"Pooppins", sans-serif;
+}
+
+
+.nav-bar {
+  display: flex;
+  position: fixed;
+  align-items: center;
+  width: 100%;
+  padding: 20px;
+  background-color: rgb(243, 226, 154, 0.6);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  z-index: 2;
+}
+
+.nav-bar a {
+  font-size: 17px;
+  font-weight: 700;
+  text-decoration: none;
+  text-align: center;
+  margin: 17px;
+  color: #014400;
+ 
+}
+
+.nav-bar a:hover {
+  color: green;
+  
+ 
+}
+
+.logo {
+  flex: 50%;
+  margin-left: 5%;
+  font-weight: 900;
+ ;
+}
+
+.logo p {
+  font-size: 20px;
+  color: #014400;
+  font-family: "Lobster Two", sans-serif;
+}
+
+.container-links {
+  flex: 40%;
+
+  margin-right: 5%;
+}
+
+.header {
+  margin-left: 6%;
+  padding-top: 120px;
+}
+
+.header h1 {
+  letter-spacing: 5px;
+  color: #f3e29a;
+  font-weight: 900;
+}
+
+#sobre,
+#localizacao {
+  scroll-margin-top: 120px;
+}
+
+main {
+  padding-top: 50px;
+  text-align: center;
+}
+
+main h2 {
+  color: #014400;
+  font-family: "Lobster Two", sans-serif;
+  font-size: 30px;
+  margin: 20px 10px;
+}
+
+figure {
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+  gap: 70px;
+}
+
+figure img {
+  width: 250px;
+  margin-right:40px;
+  margin-left: 40px;
+  border: 1px solid #f3e29a;
+  border-radius: 20px;
+  transition: transform 0.4s;
+}
+
+figure img:hover {
+  transform: scale(1.15);
+}
+
+.produtos {
+  display: flex;
+  position: relative;
+  align-items: center;
+  justify-content: center;
+ 
+}
+
+.text {
+  position: absolute;
+  bottom: 5%;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  background: #057a36;
+  padding: 2px 2px;
+  border-radius: 8px;
+  color: #f3e29a;
+}
+
+.sobre {
+  margin-top: 7%;
+  text-align: center;
+  color: #014400;
+  font-weight: 900;
+  font-family: "Lobster Two", sans-serif;
+  font-size: 30px;
+}
+
+
+.container-text p {
+  padding: 0 80px;
+  text-align: justify;
+  line-height: 1.6;
+  color: #310f0d;
+  font-weight: 900;
+  font-size: 17px;
+  margin-top: 5%;
+}
+
+
+
+
+
+
+
+.local {
+  margin-top: 5%;
+  text-align: center;
+  color: #014400;
+  font-size: 30px;
+  font-family: "Lobster Two", sans-serif;
+  font-weight: 900;
+}
+
+.container-info p{
+  padding: 0 80px;
+  text-align: justify;
+  line-height: 1.6;
+  color: #310f0d;
+  font-weight: 900;
+  font-size: 17px;
+  margin-top:20px
+
+}
+.info {
+  text-align: center;
+}
+
+address {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 30px;
+  text-align: justify;
+  font-size: 20px;
+  font-weight: 600;
+  color: #310f0d;
+  line-height: 1.6;
+}
+
+address a {
+  color: #310f0d;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+
+
+.loc {
+
+  font-size: 18px;
+  font-weight: 700;
+  font-family: "lobster two", sans-serif;
+  text-align: center;
+  text-decoration: none;
+  padding: 10px 70px;
+  margin-top: 5%;
+  border: 1px solid #014400;
+  border-radius: 20px;
+  background: #014400;
+  color: #f3e29a;
+}
+
+.destaque {
+  display: block;
+  margin-top: 5%;
+  color: #014400;
+  font-size: 30px;
+  font-family: "Lobster Two", sans-serif;
+  text-align: center;
+}
+
+
+
+
+footer {
+  border-top: 2px solid #310f0d;
+  background-image: linear-gradient(#014400, #a6af52);
+}
+
+.footer-logo {
+  margin-top: 30px;
+  margin-left: 5%;
+}
+
+.footer-logo h3 {
+  font-size: 30px;
+  color: wheat;
+  font-family: "Lobster Two", sans-serif;
+}
+
+
+
+.icons {
+  display: flex;
+  justify-content: flex-end;
+  top: 50%;
+  min-height: 100px;
+  transform: translateY(-50%);
+  text-align: center;
+  margin-right: 10%;
+}
+
+.icons img {
+  width: 50px;
+  padding: 10px;
+  transition:
+    transform 0.3s ease,
+    filter 0.3s ease;
+}
+
+.icons img:hover {
+  transform: scale(1.2) translateY(-5px);
+  filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.6));
+}
+
+
+
+.creditos {
+  display: flex;
+  padding: 20px 0;
+  text-align: center;
+  margin-left: 5%;
+}
+
+.creditos p {
+  font-size: 14px;
+  font-weight: 400;
+  color: #f3e29a;
+}
